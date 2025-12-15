@@ -1,0 +1,17 @@
+{
+    "name": "student/blog-mvc",
+    "autoload": {
+        "psr-4": {
+            "Student\\BlogMvc\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Anhelina",
+            "email": "angelinafalat@gmail.com"
+        }
+    ],
+    "require": {
+        "erusev/parsedown": "^1.7"
+    }
+}
